@@ -12,7 +12,7 @@ pico_sdk_init()
 # ---
 
 add_executable(hello_world
-  hello_world.c
+  src/hello_world.c
 )
 
 # Add pico_stdlib library which aggregates commonly used features
@@ -27,7 +27,7 @@ pico_add_extra_outputs(hello_world)
 # ---
 
 add_executable(blink
-  blink.c
+  src/blink.c
 )
 
 # Add pico_stdlib library which aggregates commonly used features
@@ -42,7 +42,7 @@ pico_add_extra_outputs(blink)
 # ---
 
 add_executable(gameoflife
-  gameoflife.c
+  src/gameoflife.c
 )
 
 # Add pico_stdlib library which aggregates commonly used features
