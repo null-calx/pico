@@ -41,16 +41,16 @@ pico_add_extra_outputs(blink)
 
 # ---
 
-add_executable(display
-  display.c
+add_executable(gameoflife
+  gameoflife.c
 )
 
 # Add pico_stdlib library which aggregates commonly used features
-target_link_libraries(display pico_stdlib hardware_i2c)
+target_link_libraries(gameoflife pico_stdlib hardware_i2c)
 
 # enable usb output, disable uart output
-pico_enable_stdio_usb(display 1)
+pico_enable_stdio_usb(gameoflife 1)
 
 # create map/bin/hex/uf2 file in addition to ELF.
-pico_add_extra_outputs(display)
+pico_add_extra_outputs(gameoflife)
 

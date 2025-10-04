@@ -1,0 +1,31 @@
+* pico
+
+** build
+
+clone https://github.com/raspberrypi/pico-sdk somewhere
+
+#+BEGIN_SRC bash
+  mkdir build
+  cd build
+
+  export PICO_SDK_PATH=<path-to-pico-sdk>
+  cmake ..
+
+  make
+#+END_SRC
+
+** upload
+
+#+BEGIN_SRC bash
+  sudo mount /dev/sd<pico>1 wherever
+  sudo cp build/whatever.uf2 wherever
+  sudo umount /dev/sd<pico>1
+#+END_SRC
+
+or build picotool and
+
+#+BEGIN_SRC bash
+  picotool load whatever.uf2
+#+END_SRC
+
+remember to hold ~bootsel~ button
